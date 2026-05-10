@@ -376,7 +376,7 @@ docker compose up --build
 
 ### Live Swagger UI
 
-> **Link coming soon** — will be added after production deployment.
+[https://task-api-production-bd4c.up.railway.app/swagger-ui/index.html](https://task-api-production-bd4c.up.railway.app/swagger-ui/index.html)
 
 ### GitHub Repository
 
@@ -747,7 +747,7 @@ docker compose up --build
 
 ### Swagger UI en producción
 
-> **Enlace próximamente** — se agregará después del despliegue en producción.
+[https://task-api-production-bd4c.up.railway.app/swagger-ui/index.html](https://task-api-production-bd4c.up.railway.app/swagger-ui/index.html)
 
 ### Repositorio en GitHub
 
