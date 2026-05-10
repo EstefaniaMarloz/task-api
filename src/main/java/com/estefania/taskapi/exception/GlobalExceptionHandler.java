@@ -3,7 +3,7 @@ package com.estefania.taskapi.exception;
 import com.estefania.taskapi.dto.response.ErrorResponse;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.authentication.BadCredentialsException;
-import org.springframework.security.authorization.AuthorizationDeniedException;
+import org.springframework.security.access.AccessDeniedException;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.validation.FieldError;
 import org.springframework.web.bind.MethodArgumentNotValidException;
@@ -28,9 +28,9 @@ public class GlobalExceptionHandler {
         return ErrorResponse.of(403, "Forbidden", ex.getMessage());
     }
 
-    @ExceptionHandler(AuthorizationDeniedException.class)
+    @ExceptionHandler(AccessDeniedException.class)
     @ResponseStatus(HttpStatus.FORBIDDEN)
-    public ErrorResponse handleAccessDenied(AuthorizationDeniedException ex) {
+    public ErrorResponse handleAccessDenied(AccessDeniedException ex) {
         return ErrorResponse.of(403, "Forbidden", "You do not have permission to perform this action");
     }
 
